@@ -1,9 +1,14 @@
 {
- "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
- "last": null,
+ "fen": "rnbqkbnr/ppppppp1/7p/8/8/4P3/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+ "last": "h7h6",
  "status": "playing",
- "moves": [],
- "ply": 0,
+ "moves": [
+  {
+   "user": "firmanzain",
+   "what": "e3"
+  }
+ ],
+ "ply": 2,
  "stats": {
   "white": 0,
   "black": 0,
