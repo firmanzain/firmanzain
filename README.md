@@ -300,8 +300,45 @@ Collect every 🪙 to unlock the door, then walk through it. Avoid the 👾. [�
 
 <!-- GAME:leaderboard:END -->
 
+### 📊 ARCADE STATS
+
+<!-- GAME:stats:START -->
+
+| 🕹️ MOVES | 👥 PLAYERS | ⭐ POINTS | 🏆 VISITOR WINS | 🔥 MOST PLAYED |
+|:-:|:-:|:-:|:-:|:-:|
+| **7** | **1** | **0** | **0** | **Tic-tac-toe** |
+
+| CABINET | PLAYS | 🟢 VISITORS | 🔴 BOT | NOTES |
+|:--|:-:|:-:|:-:|:--|
+| Tic-tac-toe | 1 | 0 | 0 | 0 draws |
+| Connect Four | 1 | 0 | 0 | 0 draws |
+| Minesweeper | 1 | 0 | 0 | boards cleared vs exploded |
+| Guess the number | 1 | 0 | - | best round: - tries |
+| Hangman | 1 | 0 | 0 | words solved vs lost |
+| Chess | 1 | 0 | 0 | 0 draws |
+| Dungeon | 1 | - | - | deepest level 1, 0 runs ended |
+
+<!-- GAME:stats:END -->
+
+### 🎰 PLAYER 1 STATS
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=firmanzain&show_icons=true&hide_rank=true&include_all_commits=true&count_private=true&bg_color=000000&title_color=ffcc00&icon_color=ff4fd8&text_color=00e5ff&border_color=ff4fd8&custom_title=HI-SCORE+TABLE" height="160" alt="Hi-score" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=firmanzain&show_icons=true&hide_rank=true&include_all_commits=true&count_private=true&bg_color=000000&title_color=ffcc00&icon_color=ff4fd8&text_color=00e5ff&border_color=ff4fd8&custom_title=HI-SCORE+TABLE" alt="Hi-score" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=firmanzain&layout=compact&langs_count=8&bg_color=000000&title_color=ffcc00&text_color=00e5ff&border_color=ff4fd8&custom_title=WEAPONS+USED" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=firmanzain&mode=weekly&background=000000&border=ff4fd8&stroke=ff4fd8&ring=ffcc00&fire=ff4fd8&currStreakNum=ffcc00&currStreakLabel=ff4fd8&sideNums=00e5ff&sideLabels=ffcc00&dates=00e5ff" alt="Combo streak" />
+</p>
+
+<p align="center">
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=firmanzain&theme=radical&bg_color=000000&title_color=ffcc00&text_color=00e5ff&border_color=ff4fd8&icon_color=ff4fd8&chart_color=ff4fd8" alt="Contribution timeline" />
+</p>
+
+<p align="center">
+  <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=firmanzain&theme=radical&bg_color=000000&title_color=ffcc00&text_color=00e5ff&border_color=ff4fd8&icon_color=ff4fd8&chart_color=ff4fd8" alt="Repos per language" />
+  <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=firmanzain&theme=radical&bg_color=000000&title_color=ffcc00&text_color=00e5ff&border_color=ff4fd8&icon_color=ff4fd8&chart_color=ff4fd8" alt="Most commit language" />
+  <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=firmanzain&theme=radical&timeZone=Asia/Jakarta&bg_color=000000&title_color=ffcc00&text_color=00e5ff&border_color=ff4fd8&icon_color=ff4fd8&chart_color=ff4fd8" alt="Productive time" />
 </p>
 
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=900&pause=900&color=FF4FD8&center=true&vCenter=true&width=400&height=30&lines=GAME+OVER%3F;CONTINUE%3F+10...+9...+8..." alt="continue" /></p>

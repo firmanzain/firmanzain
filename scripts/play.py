@@ -28,6 +28,7 @@ GAMES = {g.KEY: g for g in (tictactoe, connect4, minesweeper, guess, hangman, ch
 GAME_DIR = Path(os.environ.get("GAME_DIR", "game"))
 README = Path(os.environ.get("README_FILE", "README.md"))
 BOARD = GAME_DIR / "leaderboard.json"
+TOTALS = GAME_DIR / "totals.json"
 
 
 def load(path, default):
@@ -60,6 +61,42 @@ def render_leaderboard(board):
     return "\n".join(lines)
 
 
+def stat_line(key, s):
+    """One row per game: (visitor wins, bot wins, draws or record)."""
+    if key in ("ttt", "c4"):
+        return s["player"], s["bot"], f"{s['draw']} draws"
+    if key == "chess":
+        return s["white"], s["black"], f"{s['draw']} draws"
+    if key == "ms":
+        return s["cleared"], s["exploded"], "boards cleared vs exploded"
+    if key == "hang":
+        return s["solved"], s["hanged"], "words solved vs lost"
+    if key == "guess":
+        best = s["best"] if s["best"] is not None else "-"
+        return s["solved"], 0, f"best round: {best} tries"
+    if key == "dungeon":
+        return s["runs"], 0, f"deepest level: {s['best_level']}"
+    return 0, 0, ""
+
+
+def render_stats(all_states, leaderboard, totals):
+    moves = sum(r["moves"] for r in leaderboard.values())
+    points = sum(r["points"] for r in leaderboard.values())
+    wins = sum(stat_line(k, s["stats"])[0] for k, s in all_states.items() if k not in ("dungeon",))
+    favourite = max(totals.items(), key=lambda kv: kv[1])[0] if totals else None
+    head = (f"| 🕹️ MOVES | 👥 PLAYERS | ⭐ POINTS | 🏆 VISITOR WINS | 🔥 MOST PLAYED |\n|:-:|:-:|:-:|:-:|:-:|\n"
+            f"| **{moves}** | **{len(leaderboard)}** | **{points}** | **{wins}** | **{GAMES[favourite].NAME if favourite else '-'}** |")
+    lines = [head, "", "| CABINET | PLAYS | 🟢 VISITORS | 🔴 BOT | NOTES |", "|:--|:-:|:-:|:-:|:--|"]
+    for key, game in GAMES.items():
+        good, bad, note = stat_line(key, all_states[key]["stats"])
+        if key == "dungeon":
+            good, bad, note = "-", "-", f"deepest level {all_states[key]['stats']['best_level']}, {good} runs ended"
+        elif key == "guess":
+            bad = "-"
+        lines.append(f"| {game.NAME} | {totals.get(key, 0)} | {good} | {bad} | {note} |")
+    return "\n".join(lines)
+
+
 def state_of(game, rng):
     return load(GAME_DIR / f"{game.KEY}.json", None) or game.new(None, rng)
 
@@ -70,6 +107,7 @@ def main():
     repo = os.environ["REPO"]
     ctx = Ctx(repo)
     leaderboard = load(BOARD, {})
+    totals = load(TOTALS, {})
     states = {}
     message = ""
 
@@ -94,6 +132,8 @@ def main():
             else:
                 message, events = game.act(state, action, arg[:20], user, rng)
             states[key] = state
+            totals[key] = totals.get(key, 0) + 1
+            save(TOTALS, totals)
             row = leaderboard.setdefault(user, {"points": 0, "moves": 0})
             row["moves"] += 1
             for who, pts, label in events:
@@ -107,6 +147,8 @@ def main():
         save(GAME_DIR / f"{key}.json", state)
         text = splice(text, key, GAMES[key].render(state, ctx))
     text = splice(text, "leaderboard", render_leaderboard(leaderboard))
+    all_states = {k: states.get(k) or state_of(g, rng) for k, g in GAMES.items()}
+    text = splice(text, "stats", render_stats(all_states, leaderboard, totals))
     README.write_text(text)
     for path, content in ctx.assets.items():
         Path(path).parent.mkdir(parents=True, exist_ok=True)
