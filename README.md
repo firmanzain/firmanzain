@@ -208,13 +208,13 @@ Find the secret number from 1 to 100 with the community.
 
 <!-- GAME:guess:START -->
 
-I'm thinking of a number between **1** and **100**. `████████████████████`
+I'm thinking of a number between **1** and **34**. `███████░░░░░░░░░░░░░`
 
-Pick one: [`1`](https://github.com/firmanzain/firmanzain/issues/new?title=guess%7Ctry%7C1&body=Just%20press%20Submit%20new%20issue.%20The%20board%20updates%20in%20about%20a%20minute.) [`26`](https://github.com/firmanzain/firmanzain/issues/new?title=guess%7Ctry%7C26&body=Just%20press%20Submit%20new%20issue.%20The%20board%20updates%20in%20about%20a%20minute.) [`51`](https://github.com/firmanzain/firmanzain/issues/new?title=guess%7Ctry%7C51&body=Just%20press%20Submit%20new%20issue.%20The%20board%20updates%20in%20about%20a%20minute.) [`75`](https://github.com/firmanzain/firmanzain/issues/new?title=guess%7Ctry%7C75&body=Just%20press%20Submit%20new%20issue.%20The%20board%20updates%20in%20about%20a%20minute.) [`100`](https://github.com/firmanzain/firmanzain/issues/new?title=guess%7Ctry%7C100&body=Just%20press%20Submit%20new%20issue.%20The%20board%20updates%20in%20about%20a%20minute.)
+Pick one: [`1`](https://github.com/firmanzain/firmanzain/issues/new?title=guess%7Ctry%7C1&body=Just%20press%20Submit%20new%20issue.%20The%20board%20updates%20in%20about%20a%20minute.) [`9`](https://github.com/firmanzain/firmanzain/issues/new?title=guess%7Ctry%7C9&body=Just%20press%20Submit%20new%20issue.%20The%20board%20updates%20in%20about%20a%20minute.) [`17`](https://github.com/firmanzain/firmanzain/issues/new?title=guess%7Ctry%7C17&body=Just%20press%20Submit%20new%20issue.%20The%20board%20updates%20in%20about%20a%20minute.) [`26`](https://github.com/firmanzain/firmanzain/issues/new?title=guess%7Ctry%7C26&body=Just%20press%20Submit%20new%20issue.%20The%20board%20updates%20in%20about%20a%20minute.) [`34`](https://github.com/firmanzain/firmanzain/issues/new?title=guess%7Ctry%7C34&body=Just%20press%20Submit%20new%20issue.%20The%20board%20updates%20in%20about%20a%20minute.)
 
 Or [type your own](https://github.com/firmanzain/firmanzain/issues/new?title=guess%7Ctry%7C&body=Just%20press%20Submit%20new%20issue.%20The%20board%20updates%20in%20about%20a%20minute.) (add the number to the issue title, like `guess|try|42`).
 
-<sub>Tries this round 0 · rounds solved 0 · best - &nbsp;|&nbsp; last: no moves yet</sub>
+<sub>Tries this round 1 · rounds solved 0 · best - &nbsp;|&nbsp; last: @firmanzain 35 ⬇️</sub>
 
 <!-- GAME:guess:END -->
 
@@ -293,7 +293,7 @@ Collect every 🪙 to unlock the door, then walk through it. Avoid the 👾. [�
 
 | RANK | PLAYER | PTS | MOVES | LAST HIGHLIGHT |
 |:-:|:--|:-:|:-:|:--|
-| 🥇 | [@firmanzain](https://github.com/firmanzain) | 0 | 3 |  |
+| 🥇 | [@firmanzain](https://github.com/firmanzain) | 0 | 4 |  |
 
 <!-- GAME:leaderboard:END -->
 

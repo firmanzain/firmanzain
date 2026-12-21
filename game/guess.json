@@ -1,10 +1,15 @@
 {
  "secret": 31,
  "lo": 1,
- "hi": 100,
- "tries": 0,
+ "hi": 34,
+ "tries": 1,
  "status": "playing",
- "moves": [],
+ "moves": [
+  {
+   "user": "firmanzain",
+   "what": "35 ⬇️"
+  }
+ ],
  "stats": {
   "solved": 0,
   "best": null
