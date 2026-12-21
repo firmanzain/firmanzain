@@ -1,0 +1,12 @@
+{
+ "secret": 31,
+ "lo": 1,
+ "hi": 100,
+ "tries": 0,
+ "status": "playing",
+ "moves": [],
+ "stats": {
+  "solved": 0,
+  "best": null
+ }
+}

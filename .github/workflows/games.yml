@@ -1,4 +1,4 @@
-name: tic-tac-toe
+name: arcade games
 
 on:
   issues:
@@ -6,7 +6,7 @@ on:
 
 # one move at a time, so two visitors never overwrite each other
 concurrency:
-  group: tictactoe
+  group: arcade-games
   cancel-in-progress: false
 
 permissions:
@@ -15,7 +15,7 @@ permissions:
 
 jobs:
   play:
-    if: startsWith(github.event.issue.title, 'ttt|')
+    if: contains(github.event.issue.title, '|')
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -29,22 +29,26 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: install chess library
+        run: pip install --quiet "chess==2.0.0"
+
       - name: apply move
         env:
           ISSUE_TITLE: ${{ github.event.issue.title }}
           ISSUE_USER: ${{ github.event.issue.user.login }}
           REPO: ${{ github.repository }}
           RESULT_FILE: ${{ runner.temp }}/result.txt
-        run: python3 scripts/tictactoe.py
+        run: python3 scripts/play.py
 
       - name: commit board
         env:
           ISSUE_USER: ${{ github.event.issue.user.login }}
+          ISSUE_TITLE: ${{ github.event.issue.title }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md game/ttt.json
-          git diff --cached --quiet || git commit -m "tic-tac-toe: move by @${ISSUE_USER}"
+          git add README.md game/
+          git diff --cached --quiet || git commit -m "arcade: ${ISSUE_TITLE%%|*} move by @${ISSUE_USER}"
           git push
 
       - name: reply and close issue
@@ -56,7 +60,7 @@ jobs:
           {
             cat "$RESULT_FILE"
             echo
-            echo "Go back to the board: https://github.com/${GITHUB_REPOSITORY}"
+            echo "Back to the arcade: https://github.com/${GITHUB_REPOSITORY}"
           } > "$RUNNER_TEMP/comment.md"
           gh issue comment "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY" --body-file "$RUNNER_TEMP/comment.md"
           gh issue close "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY"

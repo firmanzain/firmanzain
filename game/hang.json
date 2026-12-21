@@ -1,0 +1,11 @@
+{
+ "word": "LARAVEL",
+ "guessed": [],
+ "misses": 0,
+ "status": "playing",
+ "moves": [],
+ "stats": {
+  "solved": 0,
+  "hanged": 0
+ }
+}

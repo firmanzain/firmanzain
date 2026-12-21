@@ -1,0 +1,12 @@
+{
+ "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+ "last": null,
+ "status": "playing",
+ "moves": [],
+ "ply": 0,
+ "stats": {
+  "white": 0,
+  "black": 0,
+  "draw": 0
+ }
+}

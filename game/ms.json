@@ -1,0 +1,12 @@
+{
+ "mines": [],
+ "opened": [],
+ "hit": null,
+ "status": "playing",
+ "moves": [],
+ "helpers": {},
+ "stats": {
+  "cleared": 0,
+  "exploded": 0
+ }
+}
