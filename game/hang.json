@@ -1,9 +1,16 @@
 {
  "word": "LARAVEL",
- "guessed": [],
+ "guessed": [
+  "A"
+ ],
  "misses": 0,
  "status": "playing",
- "moves": [],
+ "moves": [
+  {
+   "user": "firmanzain",
+   "what": "A ✅"
+  }
+ ],
  "stats": {
   "solved": 0,
   "hanged": 0
