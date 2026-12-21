@@ -1,0 +1,62 @@
+name: tic-tac-toe
+
+on:
+  issues:
+    types: [opened]
+
+# one move at a time, so two visitors never overwrite each other
+concurrency:
+  group: tictactoe
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  play:
+    if: startsWith(github.event.issue.title, 'ttt|')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      # check out the branch head, not the event SHA: a queued move must
+      # build on the board the previous move just pushed
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: apply move
+        env:
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_USER: ${{ github.event.issue.user.login }}
+          REPO: ${{ github.repository }}
+          RESULT_FILE: ${{ runner.temp }}/result.txt
+        run: python3 scripts/tictactoe.py
+
+      - name: commit board
+        env:
+          ISSUE_USER: ${{ github.event.issue.user.login }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md game/ttt.json
+          git diff --cached --quiet || git commit -m "tic-tac-toe: move by @${ISSUE_USER}"
+          git push
+
+      - name: reply and close issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          RESULT_FILE: ${{ runner.temp }}/result.txt
+        run: |
+          {
+            cat "$RESULT_FILE"
+            echo
+            echo "Go back to the board: https://github.com/${GITHUB_REPOSITORY}"
+          } > "$RUNNER_TEMP/comment.md"
+          gh issue comment "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY" --body-file "$RUNNER_TEMP/comment.md"
+          gh issue close "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY"
