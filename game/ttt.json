@@ -4,14 +4,19 @@
   "",
   "",
   "",
+  "X",
   "",
   "",
   "",
-  "",
-  ""
+  "O"
  ],
  "status": "playing",
- "moves": [],
+ "moves": [
+  {
+   "user": "firmanzain",
+   "what": "→ 5"
+  }
+ ],
  "stats": {
   "player": 0,
   "bot": 0,

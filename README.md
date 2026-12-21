@@ -138,12 +138,12 @@ Beat the bot in a 3x3 classic.
 |   |   |   |
 |:-:|:-:|:-:|
 | [⬛](https://github.com/firmanzain/firmanzain/issues/new?title=ttt%7Cmove%7C1&body=Just%20press%20Submit%20new%20issue.%20The%20board%20updates%20in%20about%20a%20minute.) | [⬛](https://github.com/firmanzain/firmanzain/issues/new?title=ttt%7Cmove%7C2&body=Just%20press%20Submit%20new%20issue.%20The%20board%20updates%20in%20about%20a%20minute.) | [⬛](https://github.com/firmanzain/firmanzain/issues/new?title=ttt%7Cmove%7C3&body=Just%20press%20Submit%20new%20issue.%20The%20board%20updates%20in%20about%20a%20minute.) |
-| [⬛](https://github.com/firmanzain/firmanzain/issues/new?title=ttt%7Cmove%7C4&body=Just%20press%20Submit%20new%20issue.%20The%20board%20updates%20in%20about%20a%20minute.) | [⬛](https://github.com/firmanzain/firmanzain/issues/new?title=ttt%7Cmove%7C5&body=Just%20press%20Submit%20new%20issue.%20The%20board%20updates%20in%20about%20a%20minute.) | [⬛](https://github.com/firmanzain/firmanzain/issues/new?title=ttt%7Cmove%7C6&body=Just%20press%20Submit%20new%20issue.%20The%20board%20updates%20in%20about%20a%20minute.) |
-| [⬛](https://github.com/firmanzain/firmanzain/issues/new?title=ttt%7Cmove%7C7&body=Just%20press%20Submit%20new%20issue.%20The%20board%20updates%20in%20about%20a%20minute.) | [⬛](https://github.com/firmanzain/firmanzain/issues/new?title=ttt%7Cmove%7C8&body=Just%20press%20Submit%20new%20issue.%20The%20board%20updates%20in%20about%20a%20minute.) | [⬛](https://github.com/firmanzain/firmanzain/issues/new?title=ttt%7Cmove%7C9&body=Just%20press%20Submit%20new%20issue.%20The%20board%20updates%20in%20about%20a%20minute.) |
+| [⬛](https://github.com/firmanzain/firmanzain/issues/new?title=ttt%7Cmove%7C4&body=Just%20press%20Submit%20new%20issue.%20The%20board%20updates%20in%20about%20a%20minute.) | ❌ | [⬛](https://github.com/firmanzain/firmanzain/issues/new?title=ttt%7Cmove%7C6&body=Just%20press%20Submit%20new%20issue.%20The%20board%20updates%20in%20about%20a%20minute.) |
+| [⬛](https://github.com/firmanzain/firmanzain/issues/new?title=ttt%7Cmove%7C7&body=Just%20press%20Submit%20new%20issue.%20The%20board%20updates%20in%20about%20a%20minute.) | [⬛](https://github.com/firmanzain/firmanzain/issues/new?title=ttt%7Cmove%7C8&body=Just%20press%20Submit%20new%20issue.%20The%20board%20updates%20in%20about%20a%20minute.) | ⭕ |
 
 **Your turn.** Click an empty ⬛ to play ❌. [🔄 New game](https://github.com/firmanzain/firmanzain/issues/new?title=ttt%7Cnew&body=Just%20press%20Submit%20new%20issue.%20The%20board%20updates%20in%20about%20a%20minute.)
 
-<sub>Visitors 0 · Bot 0 · Draws 0 &nbsp;|&nbsp; last: no moves yet</sub>
+<sub>Visitors 0 · Bot 0 · Draws 0 &nbsp;|&nbsp; last: @firmanzain → 5</sub>
 
 <!-- GAME:ttt:END -->
 
@@ -291,7 +291,9 @@ Collect every 🪙 to unlock the door, then walk through it. Avoid the 👾. [�
 
 <!-- GAME:leaderboard:START -->
 
-No players yet. Be the first! 🕹️
+| RANK | PLAYER | PTS | MOVES | LAST HIGHLIGHT |
+|:-:|:--|:-:|:-:|:--|
+| 🥇 | [@firmanzain](https://github.com/firmanzain) | 0 | 1 |  |
 
 <!-- GAME:leaderboard:END -->
 
