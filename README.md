@@ -164,11 +164,11 @@ Drop 🔴 into a column. Four in a row wins.
 | ⚫ | ⚫ | ⚫ | ⚫ | ⚫ | ⚫ | ⚫ |
 | ⚫ | ⚫ | ⚫ | ⚫ | ⚫ | ⚫ | ⚫ |
 | ⚫ | ⚫ | ⚫ | ⚫ | ⚫ | ⚫ | ⚫ |
-| ⚫ | ⚫ | ⚫ | ⚫ | ⚫ | ⚫ | ⚫ |
+| ⚫ | ⚫ | 🔴 | 🟡 | ⚫ | ⚫ | ⚫ |
 
 **Your turn.** Click ⬇️ above a column to drop 🔴. [🔄 New game](https://github.com/firmanzain/firmanzain/issues/new?title=c4%7Cnew&body=Just%20press%20Submit%20new%20issue.%20The%20board%20updates%20in%20about%20a%20minute.)
 
-<sub>Visitors 0 · Bot 0 · Draws 0 &nbsp;|&nbsp; last: no moves yet</sub>
+<sub>Visitors 0 · Bot 0 · Draws 0 &nbsp;|&nbsp; last: @firmanzain → col 3</sub>
 
 <!-- GAME:c4:END -->
 
@@ -293,7 +293,7 @@ Collect every 🪙 to unlock the door, then walk through it. Avoid the 👾. [�
 
 | RANK | PLAYER | PTS | MOVES | LAST HIGHLIGHT |
 |:-:|:--|:-:|:-:|:--|
-| 🥇 | [@firmanzain](https://github.com/firmanzain) | 0 | 1 |  |
+| 🥇 | [@firmanzain](https://github.com/firmanzain) | 0 | 2 |  |
 
 <!-- GAME:leaderboard:END -->
 

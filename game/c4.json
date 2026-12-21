@@ -48,15 +48,20 @@
   [
    "",
    "",
-   "",
-   "",
+   "R",
+   "Y",
    "",
    "",
    ""
   ]
  ],
  "status": "playing",
- "moves": [],
+ "moves": [
+  {
+   "user": "firmanzain",
+   "what": "→ col 3"
+  }
+ ],
  "stats": {
   "player": 0,
   "bot": 0,
