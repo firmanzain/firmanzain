@@ -274,7 +274,7 @@ Move the wizard together, grab the coins and find the door to the next level.
 
 **Level 1** &nbsp; ❤️❤️❤️ &nbsp; 🪙 0
 
-🧱🧱🧱🧱🧱🧱🧱🧱🧱🧱🧱<br/>🧱⬛⬛⬛⬛⬛👾🧱⬛🪙🧱<br/>🧱⬛⬛⬛⬛🧱🧱⬛⬛🧱🧱<br/>🧱🧱🪙🧱🧱⬛⬛⬛⬛⬛🧱<br/>🧱⬛🔒⬛⬛🧙⬛⬛⬛🧱🧱<br/>🧱🧱⬛⬛⬛👾⬛⬛🪙🪙🧱<br/>🧱🧱🧱🧱🧱🧱🧱🧱🧱🧱🧱
+🧱🧱🧱🧱🧱🧱🧱🧱🧱🧱🧱<br/>🧱⬛⬛⬛⬛⬛👾🧱⬛🪙🧱<br/>🧱⬛⬛⬛⬛🧱🧱⬛⬛🧱🧱<br/>🧱🧱🪙🧱🧱⬛⬛⬛⬛⬛🧱<br/>🧱⬛🔒⬛⬛⬛🧙⬛⬛🧱🧱<br/>🧱🧱⬛⬛👾⬛⬛⬛🪙🪙🧱<br/>🧱🧱🧱🧱🧱🧱🧱🧱🧱🧱🧱
 
 |   |   |   |
 |:-:|:-:|:-:|
@@ -284,7 +284,7 @@ Move the wizard together, grab the coins and find the door to the next level.
 
 Collect every 🪙 to unlock the door, then walk through it. Avoid the 👾. [🔄 New run](https://github.com/firmanzain/firmanzain/issues/new?title=dungeon%7Cnew&body=Just%20press%20Submit%20new%20issue.%20The%20board%20updates%20in%20about%20a%20minute.)
 
-<sub>Best level 1 · runs ended 0 &nbsp;|&nbsp; last: no moves yet</sub>
+<sub>Best level 1 · runs ended 0 &nbsp;|&nbsp; last: @firmanzain ➡️</sub>
 
 <!-- GAME:dungeon:END -->
 
@@ -296,7 +296,7 @@ Collect every 🪙 to unlock the door, then walk through it. Avoid the 👾. [�
 
 | RANK | PLAYER | PTS | MOVES | LAST HIGHLIGHT |
 |:-:|:--|:-:|:-:|:--|
-| 🥇 | [@firmanzain](https://github.com/firmanzain) | 0 | 6 |  |
+| 🥇 | [@firmanzain](https://github.com/firmanzain) | 0 | 7 |  |
 
 <!-- GAME:leaderboard:END -->
 
